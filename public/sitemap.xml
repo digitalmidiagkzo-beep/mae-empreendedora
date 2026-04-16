@@ -1,1 +1,34 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml"><url><loc>https://maeprodutiva.com.br/</loc><lastmod>2026-04-15T16:05:23-03:00</lastmod></url><url><loc>https://maeprodutiva.com.br/ferramentas/canva/</loc><lastmod>2026-04-15T00:00:00+00:00</lastmod></url><url><loc>https://maeprodutiva.com.br/ferramentas/hostinger/</loc><lastmod>2026-04-15T00:00:00+00:00</lastmod></url><url><loc>https://maeprodutiva.com.br/ferramentas/kiwify/</loc><lastmod>2026-04-15T00:00:00+00:00</lastmod></url><url><loc>https://maeprodutiva.com.br/ferramentas/mailerlite/</loc><lastmod>2026-04-15T00:00:00+00:00</lastmod></url><url><loc>https://maeprodutiva.com.br/ferramentas/notion/</loc><lastmod>2026-04-15T00:00:00+00:00</lastmod></url><url><loc>https://maeprodutiva.com.br/sobre/</loc><lastmod>2026-04-15T00:00:00+00:00</lastmod></url><url><loc>https://maeprodutiva.com.br/tags/</loc></url></urlset>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>http://localhost:1313/categorias/</loc>
+    <lastmod>2026-04-15T16:05:23-03:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/</loc>
+    <lastmod>2026-04-15T16:05:23-03:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/ferramentas/</loc>
+    <lastmod>2026-04-15T16:05:17-03:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/ferramentas/canva/</loc>
+    <lastmod>2026-04-15T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/ferramentas/hostinger/</loc>
+    <lastmod>2026-04-15T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/ferramentas/kiwify/</loc>
+    <lastmod>2026-04-15T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/ferramentas/mailerlite/</loc>
+    <lastmod>2026-04-15T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/ferramentas/notion/</loc>
+    <lastmod>2026-04-15T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/sobre/</loc>
+    <lastmod>2026-04-15T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/</loc>
+  </url>
+</urlset>
