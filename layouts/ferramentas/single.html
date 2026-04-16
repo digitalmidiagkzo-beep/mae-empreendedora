@@ -1,0 +1,45 @@
+{{ define "main" }}
+{{ $slug := .Params.ferramenta }}
+{{ $ferramenta := false }}
+
+{{ range site.Data.ferramentas }}
+  {{ if eq .slug $slug }}
+    {{ $ferramenta = . }}
+  {{ end }}
+{{ end }}
+
+{{ if $ferramenta }}
+<article class="post-single">
+  <header class="post-header">
+    <h1 class="post-title">{{ $ferramenta.nome }}</h1>
+    <p class="post-description">{{ $ferramenta.descricao_curta }}</p>
+  </header>
+
+  <div class="post-content">
+
+    <div style="background:#1e1e2e;padding:1.5rem;border-radius:8px;margin-bottom:2rem;">
+      <p><strong>Categoria:</strong> {{ $ferramenta.categoria }}</p>
+      <p><strong>Indicada para:</strong> {{ $ferramenta.indicada_para }}</p>
+      <p><strong>Preço:</strong>
+        {{ if eq $ferramenta.preco "0" }}Gratuito{{ else }}R$ {{ $ferramenta.preco }}/{{ $ferramenta.preco_tipo }}{{ end }}
+      </p>
+      <p><strong>Nota:</strong> {{ $ferramenta.nota }}/5 ⭐</p>
+    </div>
+
+    {{ .Content }}
+
+    <div style="margin-top:2rem;text-align:center;">
+      <a href="{{ $ferramenta.link_afiliado }}"
+         target="_blank"
+         rel="nofollow sponsored"
+         style="background:#e11d48;color:white;padding:1rem 2rem;border-radius:8px;text-decoration:none;font-weight:bold;font-size:1.1rem;">
+        Conhecer o {{ $ferramenta.nome }} →
+      </a>
+    </div>
+
+  </div>
+</article>
+{{ else }}
+<p>Ferramenta não encontrada.</p>
+{{ end }}
+{{ end }}

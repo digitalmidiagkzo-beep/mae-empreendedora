@@ -1,0 +1,51 @@
+baseURL = 'https://maeprodutiva.com.br/'
+languageCode = 'pt-br'
+title = 'Mãe Empreendedora'
+theme = 'PaperMod'
+defaultContentLanguage = 'pt-br'
+enableRobotsTXT = true
+buildDrafts = false
+buildFuture = false
+
+[params]
+  env = 'production'
+  title = 'Mãe Empreendedora'
+  description = 'Ferramentas digitais para mães que trabalham por conta própria. Organize, venda e cresça sem abrir mão da família.'
+  keywords = ['mãe empreendedora', 'ferramentas digitais', 'mãe autônoma', 'trabalhar em casa']
+  author = 'Gleice'
+  ShowReadingTime = true
+  ShowShareButtons = false
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = false
+  ShowToc = true
+
+[params.homeInfoParams]
+  Title = 'Ferramentas para Mãe Empreendedora'
+  Content = 'Aqui você encontra as melhores ferramentas digitais para organizar sua vida, atender seus clientes e fazer seu negócio crescer — mesmo com pouco tempo e crianças em casa.'
+
+[[params.socialIcons]]
+  name = 'instagram'
+  url = 'https://instagram.com/'
+
+[taxonomies]
+  category = 'categorias'
+  tag = 'tags'
+
+[[menus.main]]
+  identifier = 'ferramentas'
+  name = 'Ferramentas'
+  url = '/ferramentas/'
+  weight = 10
+
+[[menus.main]]
+  identifier = 'categorias'
+  name = 'Categorias'
+  url = '/categorias/'
+  weight = 20
+
+[[menus.main]]
+  identifier = 'sobre'
+  name = 'Sobre'
+  url = '/sobre/'
+  weight = 30

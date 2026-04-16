@@ -1,0 +1,57 @@
+[
+  {
+    "slug": "canva",
+    "nome": "Canva",
+    "categoria": "design",
+    "preco": "0",
+    "preco_tipo": "freemium",
+    "descricao_curta": "Ferramenta de design gráfico para criar posts, artes e apresentações sem precisar de designer.",
+    "indicada_para": "mãe criadora de conteúdo",
+    "link_afiliado": "https://canva.com",
+    "nota": "5"
+  },
+  {
+    "slug": "mailerlite",
+    "nome": "MailerLite",
+    "categoria": "email-marketing",
+    "preco": "0",
+    "preco_tipo": "freemium",
+    "descricao_curta": "Plataforma de email marketing gratuita até 1000 contatos, ideal para quem está começando.",
+    "indicada_para": "mãe que vende online",
+    "link_afiliado": "https://mailerlite.com",
+    "nota": "5"
+  },
+  {
+    "slug": "notion",
+    "nome": "Notion",
+    "categoria": "organizacao",
+    "preco": "0",
+    "preco_tipo": "freemium",
+    "descricao_curta": "Ferramenta completa para organizar sua vida profissional, projetos e clientes num só lugar.",
+    "indicada_para": "mãe autônoma",
+    "link_afiliado": "https://notion.so",
+    "nota": "5"
+  },
+  {
+    "slug": "hostinger",
+    "nome": "Hostinger",
+    "categoria": "presenca-digital",
+    "preco": "12",
+    "preco_tipo": "mensal",
+    "descricao_curta": "Hospedagem rápida e acessível ideal para quem quer ter site próprio sem gastar muito.",
+    "indicada_para": "mãe empreendedora",
+    "link_afiliado": "https://hostinger.com.br",
+    "nota": "4"
+  },
+  {
+    "slug": "kiwify",
+    "nome": "Kiwify",
+    "categoria": "vender-online",
+    "preco": "0",
+    "preco_tipo": "freemium",
+    "descricao_curta": "Plataforma brasileira para vender cursos e produtos digitais com saque rápido.",
+    "indicada_para": "mãe que vende curso",
+    "link_afiliado": "https://kiwify.com.br",
+    "nota": "5"
+  }
+]
